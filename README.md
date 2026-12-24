@@ -46,6 +46,7 @@ Kitne kapde diye, kitne wapas aaye, kitne baki hain aur mahine ka bill kitna ban
 - **⏰ Entry Reminder** — Roz apne time par yaad dilayegi ki aaj ka hisaab bhar do, halki si paani ki boond wali awaaz ke saath.
 - **🔐 Backup / Restore** — Backup code ya QR code se poora hisaab dusre phone mein le jao.
 - **🎨 Professional glass design** — Saaf, gol-corner wala modern interface jo har umar ke user ko asaani se samajh aaye.
+- 💰 Payment par baki paisa pehle se bhara, aur jis date ka paisa diya us date par calendar mein ₹ ka nishan
 
 ---
 
